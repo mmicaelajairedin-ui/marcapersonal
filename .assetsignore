@@ -1,0 +1,10 @@
+# Lo que NO se publica en micaelajairedin.com (se sube la carpeta entera).
+.git
+.github
+.gitignore
+.assetsignore
+.wrangler
+wrangler.jsonc
+scripts
+node_modules
+*.md
